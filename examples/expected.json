@@ -1,0 +1,43 @@
+{
+  "positive": {
+    "group": "cmt1434",
+    "historical_prediction_sha256": "b660e3d7cfa5d21b4c342b2e5202faa77a9a10c32930fd432394e53dd71d1fdf",
+    "method_counts": {
+      "base": 8,
+      "I": 13,
+      "open": 13,
+      "geo": 13,
+      "II": 1
+    },
+    "expected_ii_track_lengths": [
+      9
+    ],
+    "historical_matched": true,
+    "archive_ranges": {
+      "train.idx": {
+        "archive": "train",
+        "start": 21260497167,
+        "end": 21264997167,
+        "sha256": "b58d34407b3ba14f80911b83bff3872c9cd34391013f8faca66781f5f676e90d"
+      },
+      "cmt1434.bin": {
+        "archive": "train",
+        "start": 15254659306,
+        "end": 15266606065,
+        "sha256": "5bef1edb82d78a03351e994e747c88f75f914b091b603396953f77328d51a824"
+      }
+    }
+  },
+  "unannotated_control": {
+    "group": "45007685",
+    "method_counts": {
+      "base": 0,
+      "I": 1,
+      "open": 0,
+      "geo": 0,
+      "II": 0
+    },
+    "historical_prediction_sha256": "bcbc97c2af92adab09d89a1f138194328e69df0325ea917e938c42498e4271a0",
+    "note": "Unannotated and not independently adjudicated; not a confirmed negative."
+  }
+}

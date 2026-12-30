@@ -1,0 +1,1832 @@
+[
+  {
+    "set": "dev",
+    "stratum": "all",
+    "method": "base",
+    "n": 10,
+    "processed": 10,
+    "hours": 39.4298,
+    "tp": 3,
+    "fn": 7,
+    "sensitivity": 0.3,
+    "wilson95": [
+      0.10779,
+      0.60322
+    ],
+    "unmatched": 376,
+    "perSeq": 37.6,
+    "poissonSeq": [
+      33.8951,
+      41.5994
+    ],
+    "perHour": 9.5359,
+    "poissonHour": [
+      8.5963,
+      10.5502
+    ],
+    "frames": 155,
+    "covered": 85,
+    "atLeast5": 6,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "all",
+    "method": "I",
+    "n": 10,
+    "processed": 10,
+    "hours": 39.4298,
+    "tp": 6,
+    "fn": 4,
+    "sensitivity": 0.6,
+    "wilson95": [
+      0.31267,
+      0.83182
+    ],
+    "unmatched": 58,
+    "perSeq": 5.8,
+    "poissonSeq": [
+      4.4042,
+      7.4978
+    ],
+    "perHour": 1.471,
+    "poissonHour": [
+      1.117,
+      1.9016
+    ],
+    "frames": 155,
+    "covered": 85,
+    "atLeast5": 6,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "all",
+    "method": "open",
+    "n": 10,
+    "processed": 10,
+    "hours": 39.4298,
+    "tp": 7,
+    "fn": 3,
+    "sensitivity": 0.7,
+    "wilson95": [
+      0.39678,
+      0.89221
+    ],
+    "unmatched": 38,
+    "perSeq": 3.8,
+    "poissonSeq": [
+      2.6891,
+      5.2158
+    ],
+    "perHour": 0.9637,
+    "poissonHour": [
+      0.682,
+      1.3228
+    ],
+    "frames": 155,
+    "covered": 153,
+    "atLeast5": 10,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "all",
+    "method": "geo",
+    "n": 10,
+    "processed": 10,
+    "hours": 39.4298,
+    "tp": 7,
+    "fn": 3,
+    "sensitivity": 0.7,
+    "wilson95": [
+      0.39678,
+      0.89221
+    ],
+    "unmatched": 46,
+    "perSeq": 4.6,
+    "poissonSeq": [
+      3.3678,
+      6.1358
+    ],
+    "perHour": 1.1666,
+    "poissonHour": [
+      0.8541,
+      1.5561
+    ],
+    "frames": 155,
+    "covered": 153,
+    "atLeast5": 10,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "all",
+    "method": "II",
+    "n": 10,
+    "processed": 10,
+    "hours": 39.4298,
+    "tp": 7,
+    "fn": 3,
+    "sensitivity": 0.7,
+    "wilson95": [
+      0.39678,
+      0.89221
+    ],
+    "unmatched": 6,
+    "perSeq": 0.6,
+    "poissonSeq": [
+      0.2202,
+      1.3059
+    ],
+    "perHour": 0.1522,
+    "poissonHour": [
+      0.0558,
+      0.3312
+    ],
+    "frames": 155,
+    "covered": 153,
+    "atLeast5": 10,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "AB",
+    "method": "base",
+    "n": 6,
+    "processed": 6,
+    "hours": 29.0296,
+    "tp": 3,
+    "fn": 3,
+    "sensitivity": 0.5,
+    "wilson95": [
+      0.18762,
+      0.81238
+    ],
+    "unmatched": 203,
+    "perSeq": 33.8333,
+    "poissonSeq": [
+      29.3389,
+      38.8214
+    ],
+    "perHour": 6.9929,
+    "poissonHour": [
+      6.0639,
+      8.0238
+    ],
+    "frames": 111,
+    "covered": 73,
+    "atLeast5": 5,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "AB",
+    "method": "I",
+    "n": 6,
+    "processed": 6,
+    "hours": 29.0296,
+    "tp": 5,
+    "fn": 1,
+    "sensitivity": 0.83333,
+    "wilson95": [
+      0.4365,
+      0.96995
+    ],
+    "unmatched": 37,
+    "perSeq": 6.1667,
+    "poissonSeq": [
+      4.3419,
+      8.4999
+    ],
+    "perHour": 1.2746,
+    "poissonHour": [
+      0.8974,
+      1.7568
+    ],
+    "frames": 111,
+    "covered": 73,
+    "atLeast5": 5,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "AB",
+    "method": "open",
+    "n": 6,
+    "processed": 6,
+    "hours": 29.0296,
+    "tp": 5,
+    "fn": 1,
+    "sensitivity": 0.83333,
+    "wilson95": [
+      0.4365,
+      0.96995
+    ],
+    "unmatched": 12,
+    "perSeq": 2.0,
+    "poissonSeq": [
+      1.0334,
+      3.4936
+    ],
+    "perHour": 0.4134,
+    "poissonHour": [
+      0.2136,
+      0.7221
+    ],
+    "frames": 111,
+    "covered": 109,
+    "atLeast5": 6,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "AB",
+    "method": "geo",
+    "n": 6,
+    "processed": 6,
+    "hours": 29.0296,
+    "tp": 5,
+    "fn": 1,
+    "sensitivity": 0.83333,
+    "wilson95": [
+      0.4365,
+      0.96995
+    ],
+    "unmatched": 18,
+    "perSeq": 3.0,
+    "poissonSeq": [
+      1.778,
+      4.7413
+    ],
+    "perHour": 0.6201,
+    "poissonHour": [
+      0.3675,
+      0.98
+    ],
+    "frames": 111,
+    "covered": 109,
+    "atLeast5": 6,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "AB",
+    "method": "II",
+    "n": 6,
+    "processed": 6,
+    "hours": 29.0296,
+    "tp": 5,
+    "fn": 1,
+    "sensitivity": 0.83333,
+    "wilson95": [
+      0.4365,
+      0.96995
+    ],
+    "unmatched": 1,
+    "perSeq": 0.1667,
+    "poissonSeq": [
+      0.0042,
+      0.9286
+    ],
+    "perHour": 0.0344,
+    "poissonHour": [
+      0.0009,
+      0.1919
+    ],
+    "frames": 111,
+    "covered": 109,
+    "atLeast5": 6,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "A",
+    "method": "base",
+    "n": 1,
+    "processed": 1,
+    "hours": 6.8,
+    "tp": 1,
+    "fn": 0,
+    "sensitivity": 1.0,
+    "wilson95": [
+      0.20655,
+      1.0
+    ],
+    "unmatched": 1,
+    "perSeq": 1.0,
+    "poissonSeq": [
+      0.0253,
+      5.5716
+    ],
+    "perHour": 0.1471,
+    "poissonHour": [
+      0.0037,
+      0.8194
+    ],
+    "frames": 33,
+    "covered": 24,
+    "atLeast5": 1,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "A",
+    "method": "I",
+    "n": 1,
+    "processed": 1,
+    "hours": 6.8,
+    "tp": 1,
+    "fn": 0,
+    "sensitivity": 1.0,
+    "wilson95": [
+      0.20655,
+      1.0
+    ],
+    "unmatched": 1,
+    "perSeq": 1.0,
+    "poissonSeq": [
+      0.0253,
+      5.5716
+    ],
+    "perHour": 0.1471,
+    "poissonHour": [
+      0.0037,
+      0.8194
+    ],
+    "frames": 33,
+    "covered": 24,
+    "atLeast5": 1,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "A",
+    "method": "open",
+    "n": 1,
+    "processed": 1,
+    "hours": 6.8,
+    "tp": 1,
+    "fn": 0,
+    "sensitivity": 1.0,
+    "wilson95": [
+      0.20655,
+      1.0
+    ],
+    "unmatched": 1,
+    "perSeq": 1.0,
+    "poissonSeq": [
+      0.0253,
+      5.5716
+    ],
+    "perHour": 0.1471,
+    "poissonHour": [
+      0.0037,
+      0.8194
+    ],
+    "frames": 33,
+    "covered": 33,
+    "atLeast5": 1,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "A",
+    "method": "geo",
+    "n": 1,
+    "processed": 1,
+    "hours": 6.8,
+    "tp": 1,
+    "fn": 0,
+    "sensitivity": 1.0,
+    "wilson95": [
+      0.20655,
+      1.0
+    ],
+    "unmatched": 1,
+    "perSeq": 1.0,
+    "poissonSeq": [
+      0.0253,
+      5.5716
+    ],
+    "perHour": 0.1471,
+    "poissonHour": [
+      0.0037,
+      0.8194
+    ],
+    "frames": 33,
+    "covered": 33,
+    "atLeast5": 1,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "A",
+    "method": "II",
+    "n": 1,
+    "processed": 1,
+    "hours": 6.8,
+    "tp": 1,
+    "fn": 0,
+    "sensitivity": 1.0,
+    "wilson95": [
+      0.20655,
+      1.0
+    ],
+    "unmatched": 1,
+    "perSeq": 1.0,
+    "poissonSeq": [
+      0.0253,
+      5.5716
+    ],
+    "perHour": 0.1471,
+    "poissonHour": [
+      0.0037,
+      0.8194
+    ],
+    "frames": 33,
+    "covered": 33,
+    "atLeast5": 1,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "B",
+    "method": "base",
+    "n": 5,
+    "processed": 5,
+    "hours": 22.2295,
+    "tp": 2,
+    "fn": 3,
+    "sensitivity": 0.4,
+    "wilson95": [
+      0.11762,
+      0.76928
+    ],
+    "unmatched": 202,
+    "perSeq": 40.4,
+    "poissonSeq": [
+      35.0205,
+      46.372
+    ],
+    "perHour": 9.087,
+    "poissonHour": [
+      7.877,
+      10.4303
+    ],
+    "frames": 78,
+    "covered": 49,
+    "atLeast5": 4,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "B",
+    "method": "I",
+    "n": 5,
+    "processed": 5,
+    "hours": 22.2295,
+    "tp": 4,
+    "fn": 1,
+    "sensitivity": 0.8,
+    "wilson95": [
+      0.37553,
+      0.96378
+    ],
+    "unmatched": 36,
+    "perSeq": 7.2,
+    "poissonSeq": [
+      5.0428,
+      9.9678
+    ],
+    "perHour": 1.6195,
+    "poissonHour": [
+      1.1343,
+      2.242
+    ],
+    "frames": 78,
+    "covered": 49,
+    "atLeast5": 4,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "B",
+    "method": "open",
+    "n": 5,
+    "processed": 5,
+    "hours": 22.2295,
+    "tp": 4,
+    "fn": 1,
+    "sensitivity": 0.8,
+    "wilson95": [
+      0.37553,
+      0.96378
+    ],
+    "unmatched": 11,
+    "perSeq": 2.2,
+    "poissonSeq": [
+      1.0982,
+      3.9364
+    ],
+    "perHour": 0.4948,
+    "poissonHour": [
+      0.247,
+      0.8854
+    ],
+    "frames": 78,
+    "covered": 76,
+    "atLeast5": 5,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "B",
+    "method": "geo",
+    "n": 5,
+    "processed": 5,
+    "hours": 22.2295,
+    "tp": 4,
+    "fn": 1,
+    "sensitivity": 0.8,
+    "wilson95": [
+      0.37553,
+      0.96378
+    ],
+    "unmatched": 17,
+    "perSeq": 3.4,
+    "poissonSeq": [
+      1.9806,
+      5.4437
+    ],
+    "perHour": 0.7647,
+    "poissonHour": [
+      0.4455,
+      1.2244
+    ],
+    "frames": 78,
+    "covered": 76,
+    "atLeast5": 5,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "B",
+    "method": "II",
+    "n": 5,
+    "processed": 5,
+    "hours": 22.2295,
+    "tp": 4,
+    "fn": 1,
+    "sensitivity": 0.8,
+    "wilson95": [
+      0.37553,
+      0.96378
+    ],
+    "unmatched": 0,
+    "perSeq": 0.0,
+    "poissonSeq": [
+      0.0,
+      0.7378
+    ],
+    "perHour": 0.0,
+    "poissonHour": [
+      0.0,
+      0.1659
+    ],
+    "frames": 78,
+    "covered": 76,
+    "atLeast5": 5,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "C",
+    "method": "base",
+    "n": 4,
+    "processed": 4,
+    "hours": 10.4002,
+    "tp": 0,
+    "fn": 4,
+    "sensitivity": 0.0,
+    "wilson95": [
+      0.0,
+      0.48989
+    ],
+    "unmatched": 173,
+    "perSeq": 43.25,
+    "poissonSeq": [
+      37.0451,
+      50.1969
+    ],
+    "perHour": 16.6343,
+    "poissonHour": [
+      14.2478,
+      19.3061
+    ],
+    "frames": 44,
+    "covered": 12,
+    "atLeast5": 1,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "C",
+    "method": "I",
+    "n": 4,
+    "processed": 4,
+    "hours": 10.4002,
+    "tp": 1,
+    "fn": 3,
+    "sensitivity": 0.25,
+    "wilson95": [
+      0.04559,
+      0.69936
+    ],
+    "unmatched": 21,
+    "perSeq": 5.25,
+    "poissonSeq": [
+      3.2498,
+      8.0252
+    ],
+    "perHour": 2.0192,
+    "poissonHour": [
+      1.2499,
+      3.0865
+    ],
+    "frames": 44,
+    "covered": 12,
+    "atLeast5": 1,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "C",
+    "method": "open",
+    "n": 4,
+    "processed": 4,
+    "hours": 10.4002,
+    "tp": 2,
+    "fn": 2,
+    "sensitivity": 0.5,
+    "wilson95": [
+      0.15004,
+      0.84996
+    ],
+    "unmatched": 26,
+    "perSeq": 6.5,
+    "poissonSeq": [
+      4.246,
+      9.524
+    ],
+    "perHour": 2.4999,
+    "poissonHour": [
+      1.633,
+      3.663
+    ],
+    "frames": 44,
+    "covered": 44,
+    "atLeast5": 4,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "C",
+    "method": "geo",
+    "n": 4,
+    "processed": 4,
+    "hours": 10.4002,
+    "tp": 2,
+    "fn": 2,
+    "sensitivity": 0.5,
+    "wilson95": [
+      0.15004,
+      0.84996
+    ],
+    "unmatched": 28,
+    "perSeq": 7.0,
+    "poissonSeq": [
+      4.6514,
+      10.1169
+    ],
+    "perHour": 2.6922,
+    "poissonHour": [
+      1.789,
+      3.8911
+    ],
+    "frames": 44,
+    "covered": 44,
+    "atLeast5": 4,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "C",
+    "method": "II",
+    "n": 4,
+    "processed": 4,
+    "hours": 10.4002,
+    "tp": 2,
+    "fn": 2,
+    "sensitivity": 0.5,
+    "wilson95": [
+      0.15004,
+      0.84996
+    ],
+    "unmatched": 5,
+    "perSeq": 1.25,
+    "poissonSeq": [
+      0.4059,
+      2.9171
+    ],
+    "perHour": 0.4808,
+    "poissonHour": [
+      0.1561,
+      1.1219
+    ],
+    "frames": 44,
+    "covered": 44,
+    "atLeast5": 4,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "unknown",
+    "method": "base",
+    "n": 3,
+    "processed": 3,
+    "hours": 7.5998,
+    "tp": "",
+    "fn": "",
+    "sensitivity": "",
+    "wilson95": null,
+    "unmatched": 86,
+    "perSeq": 28.6667,
+    "poissonSeq": [
+      22.9296,
+      35.4031
+    ],
+    "perHour": 11.3161,
+    "poissonHour": [
+      9.0514,
+      13.9753
+    ],
+    "frames": 30,
+    "covered": "",
+    "atLeast5": "",
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "unknown",
+    "method": "I",
+    "n": 3,
+    "processed": 3,
+    "hours": 7.5998,
+    "tp": "",
+    "fn": "",
+    "sensitivity": "",
+    "wilson95": null,
+    "unmatched": 2,
+    "perSeq": 0.6667,
+    "poissonSeq": [
+      0.0807,
+      2.4082
+    ],
+    "perHour": 0.2632,
+    "poissonHour": [
+      0.0319,
+      0.9506
+    ],
+    "frames": 30,
+    "covered": "",
+    "atLeast5": "",
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "unknown",
+    "method": "open",
+    "n": 3,
+    "processed": 3,
+    "hours": 7.5998,
+    "tp": "",
+    "fn": "",
+    "sensitivity": "",
+    "wilson95": null,
+    "unmatched": 2,
+    "perSeq": 0.6667,
+    "poissonSeq": [
+      0.0807,
+      2.4082
+    ],
+    "perHour": 0.2632,
+    "poissonHour": [
+      0.0319,
+      0.9506
+    ],
+    "frames": 30,
+    "covered": "",
+    "atLeast5": "",
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "unknown",
+    "method": "geo",
+    "n": 3,
+    "processed": 3,
+    "hours": 7.5998,
+    "tp": "",
+    "fn": "",
+    "sensitivity": "",
+    "wilson95": null,
+    "unmatched": 3,
+    "perSeq": 1.0,
+    "poissonSeq": [
+      0.2062,
+      2.9224
+    ],
+    "perHour": 0.3947,
+    "poissonHour": [
+      0.0814,
+      1.1536
+    ],
+    "frames": 30,
+    "covered": "",
+    "atLeast5": "",
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "dev",
+    "stratum": "unknown",
+    "method": "II",
+    "n": 3,
+    "processed": 3,
+    "hours": 7.5998,
+    "tp": "",
+    "fn": "",
+    "sensitivity": "",
+    "wilson95": null,
+    "unmatched": 3,
+    "perSeq": 1.0,
+    "poissonSeq": [
+      0.2062,
+      2.9224
+    ],
+    "perHour": 0.3947,
+    "poissonHour": [
+      0.0814,
+      1.1536
+    ],
+    "frames": 30,
+    "covered": "",
+    "atLeast5": "",
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "all",
+    "method": "base",
+    "n": 65,
+    "processed": 64,
+    "hours": 223.8747,
+    "tp": 12,
+    "fn": 53,
+    "sensitivity": 0.18462,
+    "wilson95": [
+      0.10889,
+      0.29554
+    ],
+    "unmatched": 2152,
+    "perSeq": 33.625,
+    "poissonSeq": [
+      32.2192,
+      35.0764
+    ],
+    "perHour": 9.6125,
+    "poissonHour": [
+      9.2106,
+      10.0274
+    ],
+    "frames": 906,
+    "covered": 554,
+    "atLeast5": 51,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "all",
+    "method": "I",
+    "n": 65,
+    "processed": 64,
+    "hours": 223.8747,
+    "tp": 36,
+    "fn": 29,
+    "sensitivity": 0.55385,
+    "wilson95": [
+      0.43338,
+      0.6683
+    ],
+    "unmatched": 324,
+    "perSeq": 5.0625,
+    "poissonSeq": [
+      4.5262,
+      5.6449
+    ],
+    "perHour": 1.4472,
+    "poissonHour": [
+      1.2939,
+      1.6137
+    ],
+    "frames": 906,
+    "covered": 554,
+    "atLeast5": 51,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "all",
+    "method": "open",
+    "n": 65,
+    "processed": 64,
+    "hours": 223.8747,
+    "tp": 40,
+    "fn": 25,
+    "sensitivity": 0.61538,
+    "wilson95": [
+      0.49384,
+      0.72405
+    ],
+    "unmatched": 323,
+    "perSeq": 5.0469,
+    "poissonSeq": [
+      4.5114,
+      5.6284
+    ],
+    "perHour": 1.4428,
+    "poissonHour": [
+      1.2897,
+      1.609
+    ],
+    "frames": 906,
+    "covered": 879,
+    "atLeast5": 64,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "all",
+    "method": "geo",
+    "n": 65,
+    "processed": 64,
+    "hours": 223.8747,
+    "tp": 44,
+    "fn": 21,
+    "sensitivity": 0.67692,
+    "wilson95": [
+      0.55614,
+      0.77796
+    ],
+    "unmatched": 371,
+    "perSeq": 5.7969,
+    "poissonSeq": [
+      5.2219,
+      6.4178
+    ],
+    "perHour": 1.6572,
+    "poissonHour": [
+      1.4928,
+      1.8347
+    ],
+    "frames": 906,
+    "covered": 878,
+    "atLeast5": 64,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "all",
+    "method": "II",
+    "n": 65,
+    "processed": 64,
+    "hours": 223.8747,
+    "tp": 42,
+    "fn": 23,
+    "sensitivity": 0.64615,
+    "wilson95": [
+      0.52475,
+      0.75125
+    ],
+    "unmatched": 38,
+    "perSeq": 0.5938,
+    "poissonSeq": [
+      0.4202,
+      0.815
+    ],
+    "perHour": 0.1697,
+    "poissonHour": [
+      0.1201,
+      0.233
+    ],
+    "frames": 906,
+    "covered": 878,
+    "atLeast5": 64,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "AB",
+    "method": "base",
+    "n": 36,
+    "processed": 35,
+    "hours": 135.0829,
+    "tp": 11,
+    "fn": 25,
+    "sensitivity": 0.30556,
+    "wilson95": [
+      0.18004,
+      0.46856
+    ],
+    "unmatched": 1140,
+    "perSeq": 32.5714,
+    "poissonSeq": [
+      30.7079,
+      34.5185
+    ],
+    "perHour": 8.4393,
+    "poissonHour": [
+      7.9564,
+      8.9437
+    ],
+    "frames": 494,
+    "covered": 337,
+    "atLeast5": 30,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "AB",
+    "method": "I",
+    "n": 36,
+    "processed": 35,
+    "hours": 135.0829,
+    "tp": 26,
+    "fn": 10,
+    "sensitivity": 0.72222,
+    "wilson95": [
+      0.56008,
+      0.84152
+    ],
+    "unmatched": 176,
+    "perSeq": 5.0286,
+    "poissonSeq": [
+      4.3131,
+      5.8288
+    ],
+    "perHour": 1.3029,
+    "poissonHour": [
+      1.1175,
+      1.5103
+    ],
+    "frames": 494,
+    "covered": 337,
+    "atLeast5": 30,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "AB",
+    "method": "open",
+    "n": 36,
+    "processed": 35,
+    "hours": 135.0829,
+    "tp": 32,
+    "fn": 4,
+    "sensitivity": 0.88889,
+    "wilson95": [
+      0.74685,
+      0.95593
+    ],
+    "unmatched": 178,
+    "perSeq": 5.0857,
+    "poissonSeq": [
+      4.366,
+      5.8902
+    ],
+    "perHour": 1.3177,
+    "poissonHour": [
+      1.1312,
+      1.5261
+    ],
+    "frames": 494,
+    "covered": 470,
+    "atLeast5": 35,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "AB",
+    "method": "geo",
+    "n": 36,
+    "processed": 35,
+    "hours": 135.0829,
+    "tp": 32,
+    "fn": 4,
+    "sensitivity": 0.88889,
+    "wilson95": [
+      0.74685,
+      0.95593
+    ],
+    "unmatched": 204,
+    "perSeq": 5.8286,
+    "poissonSeq": [
+      5.0561,
+      6.6856
+    ],
+    "perHour": 1.5102,
+    "poissonHour": [
+      1.31,
+      1.7322
+    ],
+    "frames": 494,
+    "covered": 469,
+    "atLeast5": 35,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "AB",
+    "method": "II",
+    "n": 36,
+    "processed": 35,
+    "hours": 135.0829,
+    "tp": 30,
+    "fn": 6,
+    "sensitivity": 0.83333,
+    "wilson95": [
+      0.68109,
+      0.9213
+    ],
+    "unmatched": 15,
+    "perSeq": 0.4286,
+    "poissonSeq": [
+      0.2399,
+      0.7069
+    ],
+    "perHour": 0.111,
+    "poissonHour": [
+      0.0621,
+      0.1831
+    ],
+    "frames": 494,
+    "covered": 469,
+    "atLeast5": 35,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "A",
+    "method": "base",
+    "n": 8,
+    "processed": 7,
+    "hours": 34.4127,
+    "tp": 5,
+    "fn": 3,
+    "sensitivity": 0.625,
+    "wilson95": [
+      0.30574,
+      0.86316
+    ],
+    "unmatched": 343,
+    "perSeq": 49.0,
+    "poissonSeq": [
+      43.951,
+      54.4699
+    ],
+    "perHour": 9.9672,
+    "poissonHour": [
+      8.9402,
+      11.0799
+    ],
+    "frames": 119,
+    "covered": 83,
+    "atLeast5": 7,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "A",
+    "method": "I",
+    "n": 8,
+    "processed": 7,
+    "hours": 34.4127,
+    "tp": 7,
+    "fn": 1,
+    "sensitivity": 0.875,
+    "wilson95": [
+      0.52911,
+      0.97758
+    ],
+    "unmatched": 69,
+    "perSeq": 9.8571,
+    "poissonSeq": [
+      7.6694,
+      12.4748
+    ],
+    "perHour": 2.0051,
+    "poissonHour": [
+      1.5601,
+      2.5375
+    ],
+    "frames": 119,
+    "covered": 83,
+    "atLeast5": 7,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "A",
+    "method": "open",
+    "n": 8,
+    "processed": 7,
+    "hours": 34.4127,
+    "tp": 7,
+    "fn": 1,
+    "sensitivity": 0.875,
+    "wilson95": [
+      0.52911,
+      0.97758
+    ],
+    "unmatched": 57,
+    "perSeq": 8.1429,
+    "poissonSeq": [
+      6.1673,
+      10.55
+    ],
+    "perHour": 1.6564,
+    "poissonHour": [
+      1.2545,
+      2.146
+    ],
+    "frames": 119,
+    "covered": 101,
+    "atLeast5": 7,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "A",
+    "method": "geo",
+    "n": 8,
+    "processed": 7,
+    "hours": 34.4127,
+    "tp": 7,
+    "fn": 1,
+    "sensitivity": 0.875,
+    "wilson95": [
+      0.52911,
+      0.97758
+    ],
+    "unmatched": 62,
+    "perSeq": 8.8571,
+    "poissonSeq": [
+      6.7907,
+      11.3545
+    ],
+    "perHour": 1.8017,
+    "poissonHour": [
+      1.3813,
+      2.3096
+    ],
+    "frames": 119,
+    "covered": 101,
+    "atLeast5": 7,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "A",
+    "method": "II",
+    "n": 8,
+    "processed": 7,
+    "hours": 34.4127,
+    "tp": 6,
+    "fn": 2,
+    "sensitivity": 0.75,
+    "wilson95": [
+      0.40928,
+      0.92852
+    ],
+    "unmatched": 2,
+    "perSeq": 0.2857,
+    "poissonSeq": [
+      0.0346,
+      1.0321
+    ],
+    "perHour": 0.0581,
+    "poissonHour": [
+      0.007,
+      0.2099
+    ],
+    "frames": 119,
+    "covered": 101,
+    "atLeast5": 7,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "B",
+    "method": "base",
+    "n": 28,
+    "processed": 28,
+    "hours": 100.6702,
+    "tp": 6,
+    "fn": 22,
+    "sensitivity": 0.21429,
+    "wilson95": [
+      0.10212,
+      0.39539
+    ],
+    "unmatched": 797,
+    "perSeq": 28.4643,
+    "poissonSeq": [
+      26.5222,
+      30.511
+    ],
+    "perHour": 7.9169,
+    "poissonHour": [
+      7.3768,
+      8.4862
+    ],
+    "frames": 375,
+    "covered": 254,
+    "atLeast5": 23,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "B",
+    "method": "I",
+    "n": 28,
+    "processed": 28,
+    "hours": 100.6702,
+    "tp": 19,
+    "fn": 9,
+    "sensitivity": 0.67857,
+    "wilson95": [
+      0.49339,
+      0.82067
+    ],
+    "unmatched": 107,
+    "perSeq": 3.8214,
+    "poissonSeq": [
+      3.1318,
+      4.6178
+    ],
+    "perHour": 1.0629,
+    "poissonHour": [
+      0.8711,
+      1.2844
+    ],
+    "frames": 375,
+    "covered": 254,
+    "atLeast5": 23,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "B",
+    "method": "open",
+    "n": 28,
+    "processed": 28,
+    "hours": 100.6702,
+    "tp": 25,
+    "fn": 3,
+    "sensitivity": 0.89286,
+    "wilson95": [
+      0.72804,
+      0.96288
+    ],
+    "unmatched": 121,
+    "perSeq": 4.3214,
+    "poissonSeq": [
+      3.5858,
+      5.1636
+    ],
+    "perHour": 1.2019,
+    "poissonHour": [
+      0.9973,
+      1.4362
+    ],
+    "frames": 375,
+    "covered": 369,
+    "atLeast5": 28,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "B",
+    "method": "geo",
+    "n": 28,
+    "processed": 28,
+    "hours": 100.6702,
+    "tp": 25,
+    "fn": 3,
+    "sensitivity": 0.89286,
+    "wilson95": [
+      0.72804,
+      0.96288
+    ],
+    "unmatched": 142,
+    "perSeq": 5.0714,
+    "poissonSeq": [
+      4.2716,
+      5.9775
+    ],
+    "perHour": 1.4105,
+    "poissonHour": [
+      1.1881,
+      1.6626
+    ],
+    "frames": 375,
+    "covered": 368,
+    "atLeast5": 28,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "B",
+    "method": "II",
+    "n": 28,
+    "processed": 28,
+    "hours": 100.6702,
+    "tp": 24,
+    "fn": 4,
+    "sensitivity": 0.85714,
+    "wilson95": [
+      0.6851,
+      0.94301
+    ],
+    "unmatched": 13,
+    "perSeq": 0.4643,
+    "poissonSeq": [
+      0.2472,
+      0.7939
+    ],
+    "perHour": 0.1291,
+    "poissonHour": [
+      0.0688,
+      0.2208
+    ],
+    "frames": 375,
+    "covered": 368,
+    "atLeast5": 28,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "C",
+    "method": "base",
+    "n": 29,
+    "processed": 29,
+    "hours": 88.7918,
+    "tp": 1,
+    "fn": 28,
+    "sensitivity": 0.03448,
+    "wilson95": [
+      0.00611,
+      0.17176
+    ],
+    "unmatched": 1012,
+    "perSeq": 34.8966,
+    "poissonSeq": [
+      32.7794,
+      37.1146
+    ],
+    "perHour": 11.3975,
+    "poissonHour": [
+      10.706,
+      12.1219
+    ],
+    "frames": 412,
+    "covered": 217,
+    "atLeast5": 21,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "C",
+    "method": "I",
+    "n": 29,
+    "processed": 29,
+    "hours": 88.7918,
+    "tp": 10,
+    "fn": 19,
+    "sensitivity": 0.34483,
+    "wilson95": [
+      0.19941,
+      0.52655
+    ],
+    "unmatched": 148,
+    "perSeq": 5.1034,
+    "poissonSeq": [
+      4.3144,
+      5.9951
+    ],
+    "perHour": 1.6668,
+    "poissonHour": [
+      1.4091,
+      1.958
+    ],
+    "frames": 412,
+    "covered": 217,
+    "atLeast5": 21,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "C",
+    "method": "open",
+    "n": 29,
+    "processed": 29,
+    "hours": 88.7918,
+    "tp": 8,
+    "fn": 21,
+    "sensitivity": 0.27586,
+    "wilson95": [
+      0.14699,
+      0.45717
+    ],
+    "unmatched": 145,
+    "perSeq": 5.0,
+    "poissonSeq": [
+      4.2193,
+      5.8833
+    ],
+    "perHour": 1.633,
+    "poissonHour": [
+      1.3781,
+      1.9215
+    ],
+    "frames": 412,
+    "covered": 409,
+    "atLeast5": 29,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "C",
+    "method": "geo",
+    "n": 29,
+    "processed": 29,
+    "hours": 88.7918,
+    "tp": 12,
+    "fn": 17,
+    "sensitivity": 0.41379,
+    "wilson95": [
+      0.25513,
+      0.59262
+    ],
+    "unmatched": 167,
+    "perSeq": 5.7586,
+    "poissonSeq": [
+      4.9183,
+      6.7013
+    ],
+    "perHour": 1.8808,
+    "poissonHour": [
+      1.6064,
+      2.1887
+    ],
+    "frames": 412,
+    "covered": 409,
+    "atLeast5": 29,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "C",
+    "method": "II",
+    "n": 29,
+    "processed": 29,
+    "hours": 88.7918,
+    "tp": 12,
+    "fn": 17,
+    "sensitivity": 0.41379,
+    "wilson95": [
+      0.25513,
+      0.59262
+    ],
+    "unmatched": 23,
+    "perSeq": 0.7931,
+    "poissonSeq": [
+      0.5028,
+      1.19
+    ],
+    "perHour": 0.259,
+    "poissonHour": [
+      0.1642,
+      0.3887
+    ],
+    "frames": 412,
+    "covered": 409,
+    "atLeast5": 29,
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "unknown",
+    "method": "base",
+    "n": 30,
+    "processed": 29,
+    "hours": 226.5924,
+    "tp": "",
+    "fn": "",
+    "sensitivity": "",
+    "wilson95": null,
+    "unmatched": 648,
+    "perSeq": 22.3448,
+    "poissonSeq": [
+      20.6573,
+      24.1335
+    ],
+    "perHour": 2.8598,
+    "poissonHour": [
+      2.6438,
+      3.0887
+    ],
+    "frames": 306,
+    "covered": "",
+    "atLeast5": "",
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "unknown",
+    "method": "I",
+    "n": 30,
+    "processed": 29,
+    "hours": 226.5924,
+    "tp": "",
+    "fn": "",
+    "sensitivity": "",
+    "wilson95": null,
+    "unmatched": 96,
+    "perSeq": 3.3103,
+    "poissonSeq": [
+      2.6814,
+      4.0425
+    ],
+    "perHour": 0.4237,
+    "poissonHour": [
+      0.3432,
+      0.5174
+    ],
+    "frames": 306,
+    "covered": "",
+    "atLeast5": "",
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "unknown",
+    "method": "open",
+    "n": 30,
+    "processed": 29,
+    "hours": 226.5924,
+    "tp": "",
+    "fn": "",
+    "sensitivity": "",
+    "wilson95": null,
+    "unmatched": 87,
+    "perSeq": 3.0,
+    "poissonSeq": [
+      2.4029,
+      3.7005
+    ],
+    "perHour": 0.3839,
+    "poissonHour": [
+      0.3075,
+      0.4736
+    ],
+    "frames": 306,
+    "covered": "",
+    "atLeast5": "",
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "unknown",
+    "method": "geo",
+    "n": 30,
+    "processed": 29,
+    "hours": 226.5924,
+    "tp": "",
+    "fn": "",
+    "sensitivity": "",
+    "wilson95": null,
+    "unmatched": 94,
+    "perSeq": 3.2414,
+    "poissonSeq": [
+      2.6194,
+      3.9666
+    ],
+    "perHour": 0.4148,
+    "poissonHour": [
+      0.3352,
+      0.5077
+    ],
+    "frames": 306,
+    "covered": "",
+    "atLeast5": "",
+    "FP": null,
+    "precision": null
+  },
+  {
+    "set": "reserve",
+    "stratum": "unknown",
+    "method": "II",
+    "n": 30,
+    "processed": 29,
+    "hours": 226.5924,
+    "tp": "",
+    "fn": "",
+    "sensitivity": "",
+    "wilson95": null,
+    "unmatched": 3,
+    "perSeq": 0.1034,
+    "poissonSeq": [
+      0.0213,
+      0.3023
+    ],
+    "perHour": 0.0132,
+    "poissonHour": [
+      0.0027,
+      0.0387
+    ],
+    "frames": 306,
+    "covered": "",
+    "atLeast5": "",
+    "FP": null,
+    "precision": null
+  }
+]

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+example-run*/
+cache/
+results/
+*.fts
+*.fits
+*.bin
+*.npy
